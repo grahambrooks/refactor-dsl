@@ -1,0 +1,25 @@
+Cargo.lock
+  s_6a7400f05901ed::t_daa2ae62929537 187,189,203,205,251,253,310,312,332,334,344,346,599,601,647,649,834,836,1258,1260,1405,1407,1564,1566,1573,1575,1579,1584,1586,1708,1710,1734,1736,1793,1795,1805,1807,1816,1818,2250,2252,2596,2598,2714,2716,2760,2762,3091,3093,3144,3146
+Cargo.toml
+  s_6a7400f05901ed::t_7f81e1d9e90979 5,25,36,39,50,70,72-73,78
+rust-toolchain.toml
+  s_6a7400f05901ed::t_21d9cd6ec20520 3
+src/codemod/discovery/dependency.rs
+  s_6a7400f05901ed::t_4c547bd532d2c6 239-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "18fceb6b16d16a25bff70b6d9ba34b5982665f02",
+  "prompts": {},
+  "sessions": {
+    "s_6a7400f05901ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4accddb7-3a70-41f9-a455-cfbc9532a65c",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
